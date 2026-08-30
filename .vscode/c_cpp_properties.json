@@ -1,0 +1,28 @@
+{
+	"configurations": [
+		{
+			"name": "ajrpg_prototypeEditor Editor Linux Development (ajrpg_prototype)",
+			"compilerPath": "/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"compilerArgs": [
+				"-isysroot",
+				"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu"
+			],
+			"cStandard": "c17",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "clang-x64",
+			"compileCommands": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype.json"
+		},
+		{
+			"name": "Linux",
+			"compilerPath": "/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"compilerArgs": [
+				"-isysroot",
+				"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu"
+			],
+			"cStandard": "c17",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "clang-x64",
+			"compileCommands": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_Default.json"
+		}
+	]
+}

@@ -1,0 +1,338 @@
+[
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/CombatAIController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/CombatEnemy.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/CombatEnemySpawner.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/CombatStateTreeUtility.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/EnvQueryContext_Danger.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/AI/EnvQueryContext_Player.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Animation/AnimNotify_CheckChargedAttack.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Animation/AnimNotify_CheckCombo.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Animation/AnimNotify_DoAttackTrace.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/CombatCharacter.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/CombatGameMode.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/CombatPlayerController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Gameplay/CombatActivationVolume.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Gameplay/CombatCheckpointVolume.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Gameplay/CombatDamageableBox.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Gameplay/CombatDummy.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Gameplay/CombatLavaFloor.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Interfaces/CombatActivatable.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Interfaces/CombatAttacker.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/Interfaces/CombatDamageable.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Combat/UI/CombatLifeBar.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Platforming/Animation/AnimNotify_EndDash.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Platforming/PlatformingCharacter.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Platforming/PlatformingGameMode.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_Platforming/PlatformingPlayerController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/AI/SideScrollingAIController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/AI/SideScrollingNPC.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/AI/SideScrollingStateTreeUtility.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/Gameplay/SideScrollingJumpPad.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/Gameplay/SideScrollingMovingPlatform.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/Gameplay/SideScrollingPickup.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/Gameplay/SideScrollingSoftPlatform.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/Interfaces/SideScrollingInteractable.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/SideScrollingCameraManager.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/SideScrollingCharacter.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/SideScrollingGameMode.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/SideScrollingPlayerController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/Variant_SideScrolling/UI/SideScrollingUI.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/ajrpg_prototype.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/ajrpg_prototypeCharacter.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/ajrpg_prototypeGameMode.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	},
+	{
+		"file": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Source/ajrpg_prototype/ajrpg_prototypePlayerController.cpp",
+		"arguments": [
+			"/opt/ue-5.8.2/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v26_clang-20.1.8-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/home/bne27/Documents/git/cwong27/ajrpg_prototype/.vscode/compileCommands_ajrpg_prototype/ajrpg_prototype.0.rsp"
+		],
+		"directory": "/opt/ue-5.8.2/Engine/Source"
+	}
+]

@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "ajrpg_prototype",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/opt/ue-5.8.2"
+		}
+	],
+	"settings": {
+		"js/ts.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+			"DOTNET_HOST_PATH": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "ajrpg_prototype Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"Linux",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Test",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototype LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototype LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototype",
+					"LinuxArm64",
+					"Shipping",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototypeEditor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Debug",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototypeEditor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"DebugGame",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"ajrpg_prototypeEditor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			},
+			{
+				"label": "ajrpg_prototypeEditor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"ajrpg_prototypeEditor",
+					"Linux",
+					"Development",
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/opt/ue-5.8.2"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch ajrpg_prototype (Debug)",
+				"request": "launch",
+				"program": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Binaries/Linux/UnrealGame-Linux-Debug",
+				"preLaunchTask": "ajrpg_prototype Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototype (DebugGame)",
+				"request": "launch",
+				"program": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Binaries/Linux/UnrealGame-Linux-DebugGame",
+				"preLaunchTask": "ajrpg_prototype Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototype (Development)",
+				"request": "launch",
+				"program": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Binaries/Linux/UnrealGame",
+				"preLaunchTask": "ajrpg_prototype Linux Development Build",
+				"args": [
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototype (Test)",
+				"request": "launch",
+				"program": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Binaries/Linux/UnrealGame-Linux-Test",
+				"preLaunchTask": "ajrpg_prototype Linux Test Build",
+				"args": [
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototype (Shipping)",
+				"request": "launch",
+				"program": "/home/bne27/Documents/git/cwong27/ajrpg_prototype/Binaries/Linux/UnrealGame-Linux-Shipping",
+				"preLaunchTask": "ajrpg_prototype Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototypeEditor (Debug)",
+				"request": "launch",
+				"program": "/opt/ue-5.8.2/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "ajrpg_prototypeEditor Linux Debug Build",
+				"args": [
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject"
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototypeEditor (DebugGame)",
+				"request": "launch",
+				"program": "/opt/ue-5.8.2/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "ajrpg_prototypeEditor Linux DebugGame Build",
+				"args": [
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject"
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch ajrpg_prototypeEditor (Development)",
+				"request": "launch",
+				"program": "/opt/ue-5.8.2/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "ajrpg_prototypeEditor Linux Development Build",
+				"args": [
+					"/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject"
+				],
+				"cwd": "/opt/ue-5.8.2",
+				"type": "cppdbg",
+				"visualizerFile": "/opt/ue-5.8.2/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/opt/ue-5.8.2/Engine/Build/BatchFiles/RunUBT.sh",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/home/bne27/Documents/git/cwong27/ajrpg_prototype/ajrpg_prototype.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64",
+					"DOTNET_HOST_PATH": "/opt/ue-5.8.2/Engine/Binaries/ThirdParty/DotNet/10.0/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/opt/ue-5.8.2"
+			}
+		]
+	}
+}
